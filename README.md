@@ -44,25 +44,16 @@ Based on the findings, companies should continue investing in established techni
 
 ## Tools and skills used
 
-  -------------------------------------------------------------------------------------------------------------------
-  Tool or skill                       How it was used
-  ----------------------------------- -------------------------------------------------------------------------------
-  Python and Pandas                   Organizing, cleaning, and analyzing data
-
-  SQL                                 Querying and summarizing information
-
-  REST APIs and Flask                 Retrieving job posting information and investigating search behavior
-
-  Microsoft Excel                     Organizing and reviewing data
-
-  Jupyter Notebook                    Developing and documenting the analysis
-
-  Google Looker Studio                Creating dashboards to communicate findings
-
-  Microsoft PowerPoint                Presenting findings and business recommendations
-
-  Data validation                     Checking that search results and calculations accurately represented the data
-  -------------------------------------------------------------------------------------------------------------------
+| Tool or skill | How it was used |
+| --- | --- |
+| Python and Pandas | Organizing, cleaning, and analyzing data |
+| SQL | Querying and summarizing information |
+| REST APIs and Flask | Retrieving job posting information and investigating search behavior |
+| Microsoft Excel | Organizing and reviewing data |
+| Jupyter Notebook | Developing and documenting the analysis |
+| Google Looker Studio | Creating dashboards to communicate findings |
+| Microsoft PowerPoint | Presenting findings and business recommendations |
+| Data validation | Checking that search results and calculations accurately represented the data |
 
 ## Project report
 
